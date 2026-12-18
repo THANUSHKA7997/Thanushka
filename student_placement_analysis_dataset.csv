@@ -1,0 +1,501 @@
+Student ID,Department,Gender,10th Percentage,12th Percentage,CGPA,Active Backlogs,Internship Completed,Aptitude Score,Communication Score,Projects Completed,Technical Skills,Placement Status,Company Name,Salary Package (LPA),Graduation Year
+STU001,EEE,Male,88.75,89.41,5.45,2,No,63,69,2,"Cloud Computing, C++, SQL",Not Placed,Not Applicable,,2026
+STU002,Mechanical,Male,74.27,83.69,6.44,1,No,65,61,2,Cloud Computing,Not Placed,Not Applicable,,2026
+STU003,EEE,Male,86.79,83.65,7.81,0,No,61,63,1,"Python, Java, C++",Placed,IBM,3.93,2026
+STU004,ECE,Female,88.69,85.43,6.73,1,Yes,71,81,3,Data Analytics,Placed,TCS,5.11,2026
+STU005,ECE,Female,79.12,75.3,6.76,0,Yes,55,82,4,"SQL, Data Analytics, Python",Not Placed,Not Applicable,,2026
+STU006,ECE,Male,78.86,75.38,8.26,0,No,51,58,1,"Java, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU007,EEE,Male,79.22,84.57,6.74,0,Yes,50,76,3,"Data Analytics, Python, C++",Not Placed,Not Applicable,,2026
+STU008,CSE,Female,78.19,79.2,5.71,0,Yes,53,75,2,"C++, Web Development",Not Placed,Not Applicable,,2026
+STU009,EEE,Female,73.6,77.95,6.45,1,Yes,42,75,4,"SQL, Java, C++",Not Placed,Not Applicable,,2026
+STU010,EEE,Male,82.2,96.02,7.16,0,Yes,71,87,2,SQL,Placed,IBM,3.09,2026
+STU011,ISE,Female,73.66,76.1,6.02,0,Yes,45,56,2,"Python, Java, Data Analytics",Not Placed,Not Applicable,,2026
+STU012,ECE,Female,62.81,82.68,6.59,0,Yes,65,83,0,"Cloud Computing, SQL, Python",Not Placed,Not Applicable,,2026
+STU013,CSE,Female,84.53,97.68,7.53,0,No,50,57,0,"SQL, C++",Not Placed,Not Applicable,,2026
+STU014,CSE,Male,90.38,83.85,7.24,0,No,74,64,1,"Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU015,Mechanical,Male,80.93,82.86,8.71,1,No,84,75,4,"Java, Data Analytics, Python",Placed,TCS,8.15,2026
+STU016,ISE,Male,95.15,68.93,6.51,1,No,67,67,1,"Java, Cloud Computing, Python",Not Placed,Not Applicable,,2026
+STU017,ISE,Female,74.41,67.81,6.52,1,No,48,70,3,"Python, C++",Not Placed,Not Applicable,,2026
+STU018,CSE,Female,86.84,93.37,7.25,2,Yes,71,72,2,"Web Development, Python, Cloud Computing",Not Placed,Not Applicable,,2026
+STU019,ECE,Female,79.41,65.37,6.81,0,Yes,57,61,5,"Java, SQL",Not Placed,Not Applicable,,2026
+STU020,Mechanical,Male,77.24,71.23,7.31,1,Yes,99,53,3,"Data Analytics, C++, Cloud Computing",Placed,Accenture,5.45,2026
+STU021,Mechanical,Male,73.12,77.55,8.18,0,Yes,65,52,3,Web Development,Placed,Infosys,4.5,2026
+STU022,ECE,Male,83.4,83.52,7.45,1,No,72,68,4,Java,Not Placed,Not Applicable,,2026
+STU023,CSE,Female,71.99,91.91,7.66,2,Yes,81,75,0,Cloud Computing,Not Placed,Not Applicable,,2026
+STU024,EEE,Male,79.37,78.97,7.15,0,No,29,66,3,"Java, Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU025,CSE,Male,68.2,88.64,7.07,0,No,62,86,1,"Data Analytics, Web Development, C++",Not Placed,Not Applicable,,2026
+STU026,Mechanical,Female,89.45,77.03,7.47,0,No,50,80,3,"Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU027,ISE,Male,88.58,64.28,7.33,2,No,90,78,4,"Data Analytics, Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU028,ISE,Male,76.13,91.55,8.01,0,Yes,69,75,3,"SQL, Java",Not Placed,Not Applicable,,2026
+STU029,ISE,Male,95.28,83.68,8.25,1,No,84,73,0,"Data Analytics, C++, Java",Placed,Wipro,5.94,2026
+STU030,Civil,Female,72.47,78.75,8.88,0,No,71,80,0,"Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU031,ISE,Male,99.0,77.95,5.4,0,No,69,87,4,"Cloud Computing, SQL, Java",Placed,Accenture,4.87,2026
+STU032,EEE,Male,61.21,80.54,6.93,1,Yes,70,79,0,"Data Analytics, Python, Web Development",Placed,Tech Mahindra,6.0,2026
+STU033,Civil,Male,86.69,77.34,7.28,0,No,48,50,1,"Java, Python, Web Development",Not Placed,Not Applicable,,2026
+STU034,EEE,Male,93.95,79.31,8.75,0,No,59,50,0,Python,Not Placed,Not Applicable,,2026
+STU035,Civil,Female,69.56,83.93,6.36,0,No,40,82,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU036,CSE,Female,85.85,78.11,7.73,0,No,62,50,3,"C++, Java, Cloud Computing",Not Placed,Not Applicable,,2026
+STU037,CSE,Female,99.0,99.0,7.47,0,Yes,55,74,2,"SQL, Data Analytics",Placed,Accenture,2.0,2026
+STU038,CSE,Male,79.36,99.0,8.51,0,Yes,61,66,0,"Web Development, C++",Not Placed,Not Applicable,,2026
+STU039,ECE,Female,82.06,99.0,7.62,0,No,76,69,2,"Java, Data Analytics, SQL",Not Placed,Not Applicable,,2026
+STU040,ECE,Female,87.99,90.85,7.77,0,Yes,63,82,0,Data Analytics,Placed,Accenture,2.9,2026
+STU041,CSE,Male,90.06,72.81,5.9,0,No,100,75,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU042,CSE,Male,82.9,79.14,8.19,0,Yes,57,81,5,"Web Development, C++, Java",Placed,Unplaced,7.44,2026
+STU043,CSE,Female,83.18,82.58,8.96,0,Yes,61,75,0,"Cloud Computing, Java",Placed,Unplaced,2.09,2026
+STU044,ISE,Male,66.82,71.74,7.65,0,No,65,72,4,"Web Development, C++",Not Placed,Not Applicable,,2026
+STU045,CSE,Female,84.67,99.0,7.31,1,No,52,53,3,"Data Analytics, C++",Not Placed,Not Applicable,,2026
+STU046,Civil,Female,82.46,72.34,8.3,0,Yes,58,77,2,Python,Placed,Capgemini,5.78,2026
+STU047,EEE,Male,68.91,93.36,8.65,1,No,31,54,3,"Web Development, C++",Placed,Capgemini,3.78,2026
+STU048,ECE,Male,84.12,96.11,6.18,0,No,43,53,3,"Web Development, SQL, Cloud Computing",Not Placed,Not Applicable,,2026
+STU049,CSE,Female,76.8,92.74,6.77,1,No,79,75,0,"Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU050,EEE,Female,86.02,71.93,6.12,1,Yes,58,88,1,"Cloud Computing, SQL, Python",Placed,IBM,3.6,2026
+STU051,Mechanical,Male,72.63,55.87,9.01,1,Yes,38,65,4,Java,Not Placed,Not Applicable,,2026
+STU052,ISE,Male,86.72,65.06,8.1,3,Yes,62,68,0,Web Development,Not Placed,Not Applicable,,2026
+STU053,EEE,Male,83.48,76.1,9.25,0,Yes,51,77,3,"SQL, Python",Not Placed,Not Applicable,,2026
+STU054,CSE,Female,66.77,79.82,6.5,0,No,42,48,2,"Web Development, Java, C++",Not Placed,Not Applicable,,2026
+STU055,ECE,Female,70.15,88.36,7.75,1,Yes,74,75,1,"Cloud Computing, Web Development",Not Placed,Not Applicable,,2026
+STU056,Civil,Male,78.08,75.21,8.19,0,No,61,74,4,"SQL, Python, Cloud Computing",Placed,Wipro,2.0,2026
+STU057,ISE,Female,73.76,77.99,8.51,0,Yes,67,83,5,"Java, Cloud Computing, SQL",Placed,Accenture,5.46,2026
+STU058,ISE,Female,81.89,77.89,6.18,0,Yes,62,56,5,"Cloud Computing, Java",Placed,Unplaced,3.05,2026
+STU059,ISE,Female,84.54,87.67,6.26,0,No,68,77,1,Python,Placed,Unplaced,5.63,2026
+STU060,ISE,Female,61.77,90.02,8.59,0,No,69,82,0,"Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU061,Mechanical,Female,79.31,69.85,9.45,3,Yes,54,81,1,"Web Development, Python",Placed,Capgemini,7.01,2026
+STU062,ISE,Female,85.07,62.16,7.48,0,No,93,92,4,Python,Not Placed,Not Applicable,,2026
+STU063,ISE,Male,83.83,69.07,7.8,0,No,67,68,3,"Cloud Computing, C++, SQL",Not Placed,Not Applicable,,2026
+STU064,ECE,Male,72.26,78.49,6.65,0,Yes,73,46,1,Python,Placed,Capgemini,6.18,2026
+STU065,CSE,Male,72.25,83.45,7.78,0,Yes,66,53,3,SQL,Placed,Unplaced,4.28,2026
+STU066,ECE,Female,77.46,73.72,7.71,0,No,72,55,1,Web Development,Not Placed,Not Applicable,,2026
+STU067,Civil,Female,71.54,58.83,5.54,1,Yes,66,85,3,"Cloud Computing, SQL, Web Development",Not Placed,Not Applicable,,2026
+STU068,Mechanical,Female,73.95,76.74,8.83,0,Yes,96,70,4,"Web Development, Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU069,ECE,Female,75.63,89.69,7.04,0,Yes,68,73,4,SQL,Not Placed,Not Applicable,,2026
+STU070,CSE,Female,88.0,70.18,5.96,0,No,57,80,5,C++,Not Placed,Not Applicable,,2026
+STU071,CSE,Male,84.51,69.92,8.12,0,Yes,38,69,0,SQL,Not Placed,Not Applicable,,2026
+STU072,Civil,Male,90.53,68.89,6.23,0,Yes,86,64,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU073,ECE,Male,78.32,80.39,7.09,1,No,55,76,5,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU074,ISE,Male,76.4,99.0,7.17,0,Yes,51,60,3,"C++, Python",Not Placed,Not Applicable,,2026
+STU075,Mechanical,Female,94.93,85.29,8.76,0,Yes,54,71,0,"Cloud Computing, Java, C++",Not Placed,Not Applicable,,2026
+STU076,CSE,Male,82.68,80.06,7.85,0,No,72,77,5,Java,Placed,Wipro,6.48,2026
+STU077,Civil,Female,86.42,92.0,7.69,0,Yes,24,74,1,"SQL, C++, Cloud Computing",Not Placed,Not Applicable,,2026
+STU078,CSE,Male,94.33,75.16,9.64,0,No,92,71,0,"SQL, Cloud Computing",Placed,Capgemini,5.6,2026
+STU079,ISE,Male,90.32,80.35,7.12,0,Yes,77,57,2,"C++, Cloud Computing, SQL",Placed,Capgemini,5.55,2026
+STU080,CSE,Male,88.62,83.74,8.03,0,No,63,63,1,SQL,Not Placed,Not Applicable,,2026
+STU081,CSE,Male,81.01,83.53,8.17,0,No,80,69,4,"Web Development, SQL",Placed,Wipro,5.84,2026
+STU082,ECE,Female,78.63,87.56,7.78,0,Yes,60,48,4,Cloud Computing,Placed,IBM,4.74,2026
+STU083,ISE,Female,85.06,83.16,7.81,0,No,62,41,1,"Data Analytics, Web Development, Java",Not Placed,Not Applicable,,2026
+STU084,CSE,Female,86.37,74.72,7.4,0,Yes,80,78,4,SQL,Placed,IBM,5.13,2026
+STU085,CSE,Female,74.27,74.62,7.94,1,No,49,67,1,"Python, Web Development, SQL",Not Placed,Not Applicable,,2026
+STU086,CSE,Female,83.07,84.45,7.25,0,No,84,61,2,Python,Not Placed,Not Applicable,,2026
+STU087,Mechanical,Female,81.3,78.03,6.29,0,No,54,72,0,"SQL, Web Development",Not Placed,Not Applicable,,2026
+STU088,ISE,Male,80.64,84.33,7.46,1,No,47,49,3,Java,Not Placed,Not Applicable,,2026
+STU089,ECE,Female,89.15,81.8,6.74,3,Yes,91,76,0,"SQL, Java, Data Analytics",Placed,Accenture,5.46,2026
+STU090,CSE,Female,69.8,72.05,8.7,0,No,63,55,4,Cloud Computing,Placed,Capgemini,7.27,2026
+STU091,ISE,Male,85.17,70.11,7.85,0,Yes,64,67,2,"Data Analytics, Web Development",Placed,TCS,2.04,2026
+STU092,Mechanical,Male,75.83,93.82,7.24,0,Yes,68,68,3,"Data Analytics, Web Development",Placed,Accenture,4.09,2026
+STU093,EEE,Female,88.21,84.73,7.02,0,No,70,82,5,Cloud Computing,Placed,IBM,4.97,2026
+STU094,Mechanical,Male,59.94,65.82,6.21,0,Yes,45,57,5,"SQL, Cloud Computing, Data Analytics",Placed,Capgemini,2.72,2026
+STU095,CSE,Female,80.95,70.02,7.32,1,Yes,70,74,0,"SQL, Python",Not Placed,Not Applicable,,2026
+STU096,ISE,Male,81.9,66.24,7.08,0,Yes,65,89,4,"Cloud Computing, Data Analytics",Placed,Infosys,7.78,2026
+STU097,ISE,Female,95.36,69.42,6.08,0,Yes,66,61,4,SQL,Placed,TCS,7.81,2026
+STU098,CSE,Female,89.98,75.11,7.21,2,Yes,47,46,2,"Python, SQL",Not Placed,Not Applicable,,2026
+STU099,Mechanical,Male,85.7,87.83,6.5,0,Yes,59,77,5,"Java, Web Development, Data Analytics",Placed,Accenture,2.0,2026
+STU100,CSE,Male,74.87,80.27,7.97,0,Yes,87,56,2,"Web Development, SQL",Placed,Tech Mahindra,4.62,2026
+STU101,Civil,Male,80.46,64.41,8.37,0,Yes,72,60,2,Cloud Computing,Placed,Wipro,8.03,2026
+STU102,ISE,Male,82.88,87.96,6.95,0,Yes,55,78,4,Web Development,Not Placed,Not Applicable,,2026
+STU103,ISE,Male,78.63,83.73,6.78,0,Yes,92,74,5,Python,Not Placed,Not Applicable,,2026
+STU104,Mechanical,Female,89.16,80.6,7.65,0,No,98,80,2,Java,Placed,Accenture,2.0,2026
+STU105,ECE,Male,89.61,64.24,6.74,0,No,68,42,2,"SQL, Java, Data Analytics",Not Placed,Not Applicable,,2026
+STU106,CSE,Male,57.0,76.52,6.22,1,No,74,77,4,"Python, Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU107,ISE,Female,76.95,79.78,5.84,0,Yes,72,49,2,Web Development,Placed,TCS,2.67,2026
+STU108,Civil,Female,85.71,98.59,7.87,0,No,64,59,2,C++,Placed,TCS,3.64,2026
+STU109,Civil,Male,84.94,72.68,8.32,1,Yes,76,53,5,Java,Not Placed,Not Applicable,,2026
+STU110,ISE,Female,78.61,74.93,6.99,0,Yes,81,47,1,Data Analytics,Placed,TCS,3.11,2026
+STU111,ISE,Male,90.64,64.85,8.23,1,No,67,74,5,C++,Not Placed,Not Applicable,,2026
+STU112,Mechanical,Female,93.03,51.33,7.08,0,Yes,69,86,5,"C++, Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU113,ECE,Female,86.16,61.29,9.26,0,Yes,76,51,0,Java,Placed,Wipro,5.08,2026
+STU114,ISE,Female,88.25,82.56,8.05,0,Yes,61,98,3,"Python, C++, Data Analytics",Placed,Infosys,6.77,2026
+STU115,Civil,Male,80.04,77.91,7.79,0,No,54,80,2,"Web Development, Java, Data Analytics",Not Placed,Not Applicable,,2026
+STU116,ISE,Male,67.28,82.37,7.32,0,No,49,84,0,"SQL, Data Analytics, Python",Placed,IBM,5.38,2026
+STU117,Civil,Male,95.65,76.93,6.81,0,No,66,64,5,"Web Development, SQL",Not Placed,Not Applicable,,2026
+STU118,CSE,Male,85.22,89.63,6.68,0,Yes,82,70,0,"C++, Data Analytics, SQL",Placed,IBM,6.34,2026
+STU119,ECE,Female,80.28,78.37,9.5,2,Yes,93,75,4,C++,Not Placed,Not Applicable,,2026
+STU120,EEE,Female,74.71,88.78,6.03,0,Yes,58,69,4,"Web Development, Cloud Computing, SQL",Not Placed,Not Applicable,,2026
+STU121,EEE,Male,88.41,68.19,6.83,0,Yes,72,67,4,"Data Analytics, SQL",Not Placed,Not Applicable,,2026
+STU122,CSE,Female,82.61,85.48,8.3,0,Yes,71,60,1,"SQL, Web Development",Not Placed,Not Applicable,,2026
+STU123,Civil,Female,79.89,78.12,6.98,0,Yes,65,42,3,"C++, SQL",Not Placed,Not Applicable,,2026
+STU124,ECE,Male,99.0,70.41,8.15,1,No,90,66,5,SQL,Not Placed,Not Applicable,,2026
+STU125,CSE,Male,79.87,62.19,6.6,0,Yes,44,60,3,"Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU126,EEE,Male,88.94,88.09,7.25,1,Yes,55,55,1,"Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU127,CSE,Female,67.72,80.25,7.18,1,Yes,46,53,2,"Python, Cloud Computing, C++",Placed,TCS,4.65,2026
+STU128,Mechanical,Female,75.67,78.81,5.78,0,Yes,53,64,2,"Web Development, Cloud Computing",Not Placed,Not Applicable,,2026
+STU129,Civil,Male,86.07,83.21,7.64,0,No,67,84,2,"Java, Python",Placed,TCS,5.85,2026
+STU130,Mechanical,Female,78.55,82.88,7.15,0,Yes,57,76,5,"Data Analytics, Java, SQL",Placed,Infosys,4.94,2026
+STU131,EEE,Female,92.58,81.92,8.53,1,Yes,73,84,3,Python,Not Placed,Not Applicable,,2026
+STU132,ISE,Male,84.55,90.85,5.63,0,No,64,50,0,"Web Development, Cloud Computing, Python",Placed,Infosys,4.26,2026
+STU133,ECE,Male,80.39,73.06,6.89,0,No,62,66,3,"Python, Data Analytics, SQL",Not Placed,Not Applicable,,2026
+STU134,Civil,Female,72.1,78.97,9.2,3,Yes,71,70,5,Java,Not Placed,Not Applicable,,2026
+STU135,CSE,Male,83.22,84.5,7.17,0,No,73,60,5,"Python, SQL, Java",Not Placed,Not Applicable,,2026
+STU136,ECE,Female,87.76,74.62,7.65,0,No,59,49,0,"Data Analytics, Java",Not Placed,Not Applicable,,2026
+STU137,ISE,Male,77.81,99.0,5.66,0,No,60,71,3,"Web Development, Cloud Computing",Not Placed,Not Applicable,,2026
+STU138,CSE,Female,91.22,78.36,6.82,0,Yes,66,56,3,Cloud Computing,Not Placed,Not Applicable,,2026
+STU139,CSE,Male,69.95,90.47,6.0,0,No,84,71,1,"Web Development, Data Analytics",Not Placed,Not Applicable,,2026
+STU140,ECE,Female,81.72,77.86,5.96,0,Yes,47,67,5,"Data Analytics, Web Development",Placed,Tech Mahindra,5.09,2026
+STU141,CSE,Female,88.04,72.25,6.82,1,Yes,81,59,3,"Cloud Computing, Python, Java",Not Placed,Not Applicable,,2026
+STU142,ECE,Female,99.0,69.69,7.47,0,No,58,56,4,"SQL, Python",Placed,Infosys,3.63,2026
+STU143,EEE,Male,79.2,75.49,7.47,0,Yes,84,73,1,"SQL, C++, Data Analytics",Not Placed,Not Applicable,,2026
+STU144,ISE,Female,60.07,70.17,8.09,0,No,44,73,3,"Cloud Computing, Java",Placed,IBM,4.84,2026
+STU145,EEE,Female,79.07,76.73,7.25,2,Yes,67,75,2,"SQL, Java",Placed,Tech Mahindra,5.63,2026
+STU146,ECE,Female,90.65,60.47,5.43,0,Yes,70,63,4,"Cloud Computing, Python, Web Development",Not Placed,Not Applicable,,2026
+STU147,Mechanical,Female,93.0,86.45,6.52,0,Yes,91,58,5,"C++, Web Development, Data Analytics",Placed,IBM,5.45,2026
+STU148,ECE,Male,83.98,77.41,8.88,0,Yes,68,81,3,"SQL, Python, Web Development",Placed,Tech Mahindra,5.07,2026
+STU149,CSE,Female,84.08,77.01,8.07,0,No,65,83,1,Java,Not Placed,Not Applicable,,2026
+STU150,CSE,Male,94.71,90.24,7.69,0,Yes,78,65,2,"Python, Data Analytics, Java",Not Placed,Not Applicable,,2026
+STU151,ECE,Male,65.54,87.3,9.21,0,Yes,78,88,5,"SQL, Web Development",Placed,Capgemini,4.2,2026
+STU152,EEE,Male,67.95,85.43,8.42,0,No,35,66,5,Web Development,Placed,Accenture,4.76,2026
+STU153,Mechanical,Male,91.64,86.03,7.27,2,No,68,71,5,"Cloud Computing, Java, Web Development",Not Placed,Not Applicable,,2026
+STU154,ISE,Female,92.71,49.52,6.78,0,Yes,46,55,5,"Data Analytics, C++, Java",Not Placed,Not Applicable,,2026
+STU155,CSE,Male,72.84,88.66,8.13,0,Yes,55,86,5,Java,Not Placed,Not Applicable,,2026
+STU156,CSE,Female,75.9,71.98,6.13,0,No,35,65,5,"Python, Web Development",Not Placed,Not Applicable,,2026
+STU157,ISE,Female,82.51,82.45,5.62,1,Yes,52,81,2,"Java, Cloud Computing, Web Development",Not Placed,Not Applicable,,2026
+STU158,CSE,Female,79.87,72.66,7.89,0,Yes,61,80,0,"Java, C++",Placed,IBM,3.19,2026
+STU159,ECE,Male,64.96,82.17,8.98,0,Yes,59,70,5,"Web Development, Java",Placed,Infosys,4.54,2026
+STU160,CSE,Male,85.52,85.45,7.63,0,No,73,73,0,"C++, Java",Not Placed,Not Applicable,,2026
+STU161,ISE,Female,85.91,82.52,6.0,3,Yes,51,85,2,"Python, Java",Not Placed,Not Applicable,,2026
+STU162,CSE,Female,83.43,79.72,6.74,0,No,68,59,0,"Java, Data Analytics, C++",Not Placed,Not Applicable,,2026
+STU163,CSE,Female,83.85,75.22,8.71,0,Yes,62,71,5,"Java, Data Analytics",Placed,Capgemini,6.01,2026
+STU164,CSE,Male,87.94,99.0,6.64,0,No,77,76,0,"Cloud Computing, Data Analytics, SQL",Placed,Accenture,8.92,2026
+STU165,EEE,Female,87.25,75.07,5.59,0,No,46,92,0,"Python, Cloud Computing",Not Placed,Not Applicable,,2026
+STU166,ISE,Female,81.71,85.31,7.2,0,Yes,38,66,3,"SQL, Java, Python",Placed,Accenture,2.0,2026
+STU167,CSE,Female,85.67,83.87,6.25,0,No,79,68,4,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU168,Mechanical,Male,83.19,88.19,7.49,1,Yes,55,46,5,"Web Development, Python, SQL",Placed,IBM,4.6,2026
+STU169,Mechanical,Male,72.57,72.02,7.61,0,Yes,81,72,3,"SQL, Data Analytics, Java",Placed,Tech Mahindra,6.23,2026
+STU170,CSE,Male,82.4,71.91,7.47,0,Yes,100,63,3,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU171,EEE,Female,84.92,72.01,7.05,0,Yes,72,86,1,Java,Placed,Unplaced,5.41,2026
+STU172,EEE,Female,73.52,89.37,7.04,0,Yes,78,58,0,"Data Analytics, Java",Placed,Wipro,3.6,2026
+STU173,EEE,Female,75.31,74.78,6.46,3,Yes,87,78,4,"Cloud Computing, Python, Web Development",Not Placed,Not Applicable,,2026
+STU174,CSE,Male,74.34,69.22,7.1,0,No,68,76,3,Web Development,Not Placed,Not Applicable,,2026
+STU175,CSE,Female,84.11,61.38,6.4,0,No,66,63,5,"C++, Data Analytics",Placed,Wipro,3.03,2026
+STU176,CSE,Male,65.29,78.2,7.41,0,Yes,59,67,2,SQL,Not Placed,Not Applicable,,2026
+STU177,Civil,Female,77.89,84.38,8.01,0,No,82,86,3,Python,Not Placed,Not Applicable,,2026
+STU178,ISE,Male,81.12,73.51,5.91,0,No,69,59,4,"Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU179,ISE,Female,84.5,84.85,6.32,0,No,54,56,5,"Data Analytics, Web Development",Placed,Wipro,6.34,2026
+STU180,EEE,Female,69.46,89.43,7.89,0,No,56,69,5,"Data Analytics, Web Development, SQL",Not Placed,Not Applicable,,2026
+STU181,CSE,Female,71.36,83.32,7.65,0,No,32,59,2,"Python, Java",Placed,Wipro,6.01,2026
+STU182,EEE,Male,77.9,84.16,6.31,0,Yes,69,30,2,Java,Placed,TCS,2.0,2026
+STU183,ECE,Male,82.12,91.05,7.68,0,No,78,99,3,"Python, C++",Placed,TCS,6.91,2026
+STU184,CSE,Female,90.35,99.0,6.65,0,Yes,60,58,4,"SQL, Java, C++",Not Placed,Not Applicable,,2026
+STU185,CSE,Female,93.62,82.61,8.23,0,Yes,68,76,3,"Web Development, C++, Java",Placed,Wipro,5.98,2026
+STU186,CSE,Male,92.26,80.12,5.02,0,No,90,72,2,"Data Analytics, Python, Web Development",Placed,TCS,3.17,2026
+STU187,EEE,Female,89.51,90.49,8.24,0,No,37,67,5,Web Development,Not Placed,Not Applicable,,2026
+STU188,CSE,Female,95.52,87.49,8.05,1,No,70,54,1,Java,Not Placed,Not Applicable,,2026
+STU189,CSE,Male,96.14,95.7,6.4,0,Yes,100,89,1,"Java, Cloud Computing",Placed,Tech Mahindra,2.88,2026
+STU190,ISE,Male,80.97,95.93,7.05,0,Yes,57,70,1,"Python, Web Development, Cloud Computing",Placed,Capgemini,5.85,2026
+STU191,Civil,Female,88.02,91.23,7.36,3,Yes,43,74,3,"SQL, Data Analytics",Placed,Accenture,4.0,2026
+STU192,ECE,Female,77.99,89.8,7.68,1,No,76,58,4,Python,Not Placed,Not Applicable,,2026
+STU193,Mechanical,Female,77.18,70.99,8.98,0,No,84,87,5,"Java, SQL",Not Placed,Not Applicable,,2026
+STU194,EEE,Female,79.47,95.5,6.96,0,Yes,99,62,2,"Data Analytics, Java",Placed,Infosys,3.25,2026
+STU195,CSE,Male,73.38,70.17,7.68,0,No,69,77,4,"SQL, C++, Java",Not Placed,Not Applicable,,2026
+STU196,ISE,Male,88.92,88.19,6.86,0,No,55,64,4,"Data Analytics, C++, Cloud Computing",Placed,Wipro,2.85,2026
+STU197,Mechanical,Female,80.61,68.11,6.7,0,Yes,87,78,4,"Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU198,Civil,Female,73.83,80.36,5.37,0,No,63,93,5,"Data Analytics, Java",Placed,Accenture,3.9,2026
+STU199,ECE,Female,94.4,79.98,8.22,0,Yes,56,84,2,C++,Not Placed,Not Applicable,,2026
+STU200,Civil,Female,93.09,85.53,7.65,0,Yes,86,81,1,Data Analytics,Placed,IBM,4.63,2026
+STU201,ISE,Male,97.36,82.16,8.2,0,Yes,68,88,2,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU202,ISE,Male,86.89,77.86,5.6,0,Yes,66,65,5,"Cloud Computing, Java",Placed,Accenture,4.54,2026
+STU203,Mechanical,Male,91.41,71.35,5.78,0,No,75,75,3,"C++, Data Analytics, Cloud Computing",Placed,Infosys,7.28,2026
+STU204,ISE,Female,86.5,63.21,7.29,1,Yes,73,65,0,"Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU205,Civil,Male,82.41,93.28,9.08,2,Yes,71,75,2,"Python, SQL",Placed,TCS,7.95,2026
+STU206,Mechanical,Male,85.43,71.84,6.44,0,No,53,82,3,"Web Development, Data Analytics, C++",Placed,Tech Mahindra,6.66,2026
+STU207,Mechanical,Male,87.62,71.67,9.56,0,No,43,59,5,"Java, Cloud Computing, SQL",Placed,Infosys,8.07,2026
+STU208,CSE,Male,92.61,71.03,6.41,1,Yes,48,48,2,Web Development,Not Placed,Not Applicable,,2026
+STU209,CSE,Female,75.89,79.92,8.33,1,No,57,61,2,"Java, Data Analytics",Not Placed,Not Applicable,,2026
+STU210,CSE,Male,95.2,71.83,7.36,0,No,67,70,4,Cloud Computing,Not Placed,Not Applicable,,2026
+STU211,ISE,Male,79.04,77.86,8.06,0,Yes,66,57,4,"Python, Web Development",Not Placed,Not Applicable,,2026
+STU212,ISE,Female,84.62,99.0,6.34,0,Yes,87,59,1,C++,Not Placed,Not Applicable,,2026
+STU213,ISE,Female,80.38,84.5,6.39,0,Yes,46,64,3,Python,Not Placed,Not Applicable,,2026
+STU214,Mechanical,Male,76.1,86.91,8.84,0,Yes,64,74,0,Web Development,Not Placed,Not Applicable,,2026
+STU215,ISE,Female,93.1,77.78,8.4,1,Yes,70,47,5,"Java, Data Analytics, Python",Not Placed,Not Applicable,,2026
+STU216,ISE,Male,78.71,93.99,8.35,0,Yes,73,58,5,"Web Development, Python",Placed,Capgemini,5.72,2026
+STU217,EEE,Male,85.6,51.38,7.7,1,No,78,69,3,"C++, Web Development",Placed,Capgemini,5.36,2026
+STU218,ISE,Male,83.58,92.9,5.67,0,No,62,58,0,"SQL, C++",Placed,Accenture,2.25,2026
+STU219,Mechanical,Male,77.84,79.74,7.0,0,No,100,88,3,C++,Placed,Capgemini,2.14,2026
+STU220,CSE,Male,91.41,75.3,7.23,1,No,73,64,4,"Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU221,CSE,Female,84.98,87.5,8.27,2,No,59,81,5,Java,Not Placed,Not Applicable,,2026
+STU222,EEE,Female,89.43,87.7,8.37,0,No,65,64,1,"Web Development, SQL",Not Placed,Not Applicable,,2026
+STU223,CSE,Male,95.54,73.39,7.9,0,Yes,69,70,2,"Java, SQL",Not Placed,Not Applicable,,2026
+STU224,CSE,Male,74.93,74.84,8.5,0,Yes,76,66,4,SQL,Placed,Accenture,6.93,2026
+STU225,CSE,Female,73.16,71.44,7.51,0,Yes,72,52,5,Python,Placed,Wipro,4.23,2026
+STU226,ISE,Female,68.84,87.8,8.15,0,Yes,72,78,0,"Web Development, Python",Placed,Unplaced,8.2,2026
+STU227,ECE,Male,99.0,70.85,8.38,0,No,75,68,2,"Python, Java, SQL",Not Placed,Not Applicable,,2026
+STU228,Civil,Female,87.22,87.32,6.74,0,Yes,58,80,0,"Java, Cloud Computing",Not Placed,Not Applicable,,2026
+STU229,ISE,Female,74.6,95.75,7.34,0,No,54,50,1,"Cloud Computing, SQL, C++",Not Placed,Not Applicable,,2026
+STU230,ISE,Male,95.76,80.65,7.97,0,Yes,51,45,3,Java,Placed,Unplaced,4.43,2026
+STU231,ISE,Male,84.75,88.94,8.15,2,No,72,76,1,Java,Not Placed,Not Applicable,,2026
+STU232,ECE,Female,85.79,79.06,6.74,2,Yes,82,71,2,"Data Analytics, SQL, Cloud Computing",Not Placed,Not Applicable,,2026
+STU233,ISE,Female,78.32,80.41,8.54,0,No,76,63,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU234,ECE,Male,99.0,95.76,9.23,0,Yes,57,72,1,Web Development,Not Placed,Not Applicable,,2026
+STU235,Mechanical,Female,89.21,82.77,6.05,0,Yes,81,85,1,"Web Development, Cloud Computing",Placed,Wipro,6.5,2026
+STU236,EEE,Male,75.24,96.43,8.67,0,Yes,66,72,2,"SQL, Java, Cloud Computing",Placed,Unplaced,6.68,2026
+STU237,ISE,Female,59.36,58.72,6.38,0,Yes,70,95,2,Web Development,Placed,Accenture,3.42,2026
+STU238,CSE,Male,67.6,94.1,6.72,0,Yes,83,69,5,"Java, Cloud Computing",Placed,Tech Mahindra,3.5,2026
+STU239,ECE,Male,99.0,79.1,8.95,0,No,48,64,5,Java,Placed,Capgemini,7.75,2026
+STU240,CSE,Female,96.65,79.41,9.79,0,Yes,49,100,0,"Java, Python",Not Placed,Not Applicable,,2026
+STU241,EEE,Male,68.07,77.35,6.94,0,No,63,79,1,Java,Not Placed,Not Applicable,,2026
+STU242,EEE,Male,90.89,74.33,6.77,0,No,37,54,0,"Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU243,CSE,Female,77.1,87.36,6.04,2,No,66,77,3,Web Development,Placed,IBM,5.1,2026
+STU244,CSE,Male,74.49,79.28,8.66,0,Yes,60,72,1,"C++, Java, Cloud Computing",Placed,Tech Mahindra,7.04,2026
+STU245,ISE,Female,73.87,79.24,6.95,2,Yes,60,61,4,Java,Not Placed,Not Applicable,,2026
+STU246,Mechanical,Male,83.53,77.1,7.4,0,Yes,99,59,1,"C++, SQL, Python",Not Placed,Not Applicable,,2026
+STU247,ISE,Male,81.92,62.75,6.14,0,Yes,51,72,5,Data Analytics,Placed,Unplaced,2.67,2026
+STU248,Civil,Male,90.72,92.38,6.73,0,Yes,95,55,0,Cloud Computing,Not Placed,Not Applicable,,2026
+STU249,EEE,Male,72.86,74.78,8.18,0,Yes,68,79,5,"Web Development, Java, C++",Placed,Unplaced,7.75,2026
+STU250,Mechanical,Female,84.59,87.49,6.73,0,Yes,49,74,4,"Java, C++",Placed,Infosys,5.51,2026
+STU251,EEE,Female,75.46,83.7,8.07,0,Yes,58,63,5,"SQL, C++, Python",Not Placed,Not Applicable,,2026
+STU252,ECE,Male,99.0,77.72,7.66,0,Yes,80,68,0,Web Development,Placed,Tech Mahindra,3.73,2026
+STU253,ISE,Male,80.79,73.92,6.62,0,Yes,46,60,0,C++,Placed,Unplaced,5.64,2026
+STU254,CSE,Male,74.12,73.8,6.48,0,Yes,78,82,5,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU255,ECE,Female,87.64,83.8,6.41,0,Yes,76,78,1,Python,Not Placed,Not Applicable,,2026
+STU256,ISE,Female,69.74,65.78,6.58,1,No,66,83,2,Web Development,Not Placed,Not Applicable,,2026
+STU257,EEE,Male,76.84,91.63,7.09,0,Yes,62,76,4,Java,Placed,TCS,4.9,2026
+STU258,ECE,Female,88.34,69.75,8.42,0,No,86,99,1,"Cloud Computing, Python",Not Placed,Not Applicable,,2026
+STU259,CSE,Male,84.3,74.08,6.49,0,No,48,78,5,Java,Not Placed,Not Applicable,,2026
+STU260,ISE,Female,89.83,75.15,7.95,0,Yes,81,55,5,Python,Placed,Infosys,5.61,2026
+STU261,CSE,Male,74.41,66.5,8.27,0,No,67,51,4,Cloud Computing,Placed,IBM,4.4,2026
+STU262,CSE,Female,74.11,76.63,7.51,0,Yes,92,63,2,Java,Placed,Infosys,4.56,2026
+STU263,Mechanical,Female,79.06,78.23,7.02,0,Yes,82,42,3,SQL,Not Placed,Not Applicable,,2026
+STU264,CSE,Male,76.99,93.05,6.66,0,No,84,64,4,"Web Development, SQL",Placed,Wipro,5.48,2026
+STU265,ISE,Female,87.58,84.42,7.34,0,Yes,76,96,1,"Java, Python, Cloud Computing",Not Placed,Not Applicable,,2026
+STU266,ISE,Male,72.92,75.56,6.89,0,Yes,70,84,1,"C++, Python, Java",Placed,Unplaced,2.34,2026
+STU267,EEE,Female,89.01,89.1,7.68,1,No,57,66,3,"Java, Cloud Computing",Placed,Tech Mahindra,5.19,2026
+STU268,ECE,Male,79.78,84.88,6.32,0,No,79,91,1,"Java, SQL, Data Analytics",Placed,Accenture,5.3,2026
+STU269,ISE,Male,85.78,88.26,6.59,0,No,58,63,5,"Cloud Computing, Java, SQL",Not Placed,Not Applicable,,2026
+STU270,CSE,Male,86.37,67.18,7.43,0,No,69,66,1,"Web Development, Python, Cloud Computing",Placed,Infosys,5.93,2026
+STU271,EEE,Female,73.31,77.22,7.63,1,Yes,57,69,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU272,ECE,Male,77.4,69.26,5.67,0,Yes,76,77,2,"Web Development, C++",Not Placed,Not Applicable,,2026
+STU273,Civil,Male,89.42,72.87,8.45,1,Yes,78,91,4,Web Development,Not Placed,Not Applicable,,2026
+STU274,ISE,Female,62.24,59.78,7.53,1,No,68,71,2,"Cloud Computing, Web Development, SQL",Not Placed,Not Applicable,,2026
+STU275,EEE,Female,73.19,99.0,7.78,0,Yes,96,80,0,"Java, Data Analytics, C++",Not Placed,Not Applicable,,2026
+STU276,ISE,Male,76.14,81.0,7.12,1,Yes,68,70,5,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU277,CSE,Female,77.16,79.62,5.82,0,No,78,89,4,"Java, Web Development",Not Placed,Not Applicable,,2026
+STU278,ECE,Female,82.92,65.87,6.08,0,Yes,98,87,1,"Web Development, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU279,CSE,Female,86.95,66.91,8.01,0,Yes,85,70,0,"Java, Web Development, SQL",Not Placed,Not Applicable,,2026
+STU280,CSE,Male,88.6,82.66,7.49,0,Yes,53,66,3,"Data Analytics, Python",Not Placed,Not Applicable,,2026
+STU281,ISE,Female,79.92,85.95,7.16,0,No,50,72,0,"Data Analytics, Web Development",Not Placed,Not Applicable,,2026
+STU282,CSE,Female,86.6,66.06,6.77,3,No,66,74,1,"SQL, Web Development",Not Placed,Not Applicable,,2026
+STU283,ISE,Female,75.45,80.4,7.09,0,Yes,91,75,2,C++,Not Placed,Not Applicable,,2026
+STU284,ECE,Male,80.32,93.07,7.75,0,No,82,65,4,"Data Analytics, Python",Not Placed,Not Applicable,,2026
+STU285,Mechanical,Male,85.64,77.34,6.75,0,No,56,77,2,"Java, Python",Placed,Tech Mahindra,6.08,2026
+STU286,ECE,Male,85.69,85.81,6.57,0,No,49,67,1,Java,Not Placed,Not Applicable,,2026
+STU287,CSE,Male,86.42,88.51,8.13,0,Yes,66,62,1,Java,Not Placed,Not Applicable,,2026
+STU288,Mechanical,Female,69.96,86.45,9.45,0,Yes,72,96,4,"Web Development, SQL, C++",Not Placed,Not Applicable,,2026
+STU289,Mechanical,Female,98.21,84.48,7.02,0,Yes,59,46,1,Java,Placed,Capgemini,2.72,2026
+STU290,ECE,Female,82.63,88.06,5.75,0,Yes,67,78,1,Web Development,Placed,Infosys,2.0,2026
+STU291,ECE,Male,75.69,83.48,7.13,0,Yes,54,83,4,Data Analytics,Not Placed,Not Applicable,,2026
+STU292,EEE,Male,93.04,86.31,8.13,2,Yes,66,67,5,"Web Development, Python, C++",Not Placed,Not Applicable,,2026
+STU293,Civil,Male,96.98,79.1,6.75,1,Yes,89,64,1,"Web Development, Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU294,CSE,Male,87.61,83.48,7.17,0,No,68,70,1,"C++, Java, Cloud Computing",Not Placed,Not Applicable,,2026
+STU295,CSE,Female,72.09,62.66,7.54,0,No,76,44,4,"SQL, Java",Placed,Tech Mahindra,4.01,2026
+STU296,ECE,Female,76.3,85.62,7.54,2,No,72,54,2,"Java, SQL, C++",Not Placed,Not Applicable,,2026
+STU297,Civil,Female,70.1,92.83,6.61,0,Yes,52,54,3,Cloud Computing,Not Placed,Not Applicable,,2026
+STU298,ISE,Female,86.7,77.68,7.22,0,No,63,76,3,"Java, Python",Placed,Infosys,3.61,2026
+STU299,ISE,Female,86.1,82.81,7.45,2,No,81,68,0,"Java, SQL, Python",Not Placed,Not Applicable,,2026
+STU300,CSE,Female,88.31,99.0,7.03,0,Yes,60,90,1,"SQL, C++",Placed,Tech Mahindra,2.25,2026
+STU301,CSE,Male,99.0,76.33,5.73,0,Yes,87,66,4,"SQL, Java, Cloud Computing",Not Placed,Not Applicable,,2026
+STU302,ECE,Male,80.7,67.28,7.8,0,Yes,79,73,5,"SQL, Data Analytics",Placed,Capgemini,5.83,2026
+STU303,CSE,Male,78.04,66.56,7.82,0,Yes,53,58,4,C++,Placed,TCS,5.73,2026
+STU304,CSE,Male,73.49,93.52,9.22,3,Yes,68,93,0,Data Analytics,Not Placed,Not Applicable,,2026
+STU305,Civil,Female,88.5,65.23,7.23,3,No,80,69,3,Data Analytics,Not Placed,Not Applicable,,2026
+STU306,ECE,Male,90.85,53.75,6.57,0,Yes,74,73,4,"Java, C++, Web Development",Not Placed,Not Applicable,,2026
+STU307,Mechanical,Female,81.43,81.83,8.96,0,Yes,86,69,3,"SQL, Java",Placed,Capgemini,6.03,2026
+STU308,CSE,Female,73.29,99.0,7.22,0,Yes,72,77,1,Python,Not Placed,Not Applicable,,2026
+STU309,ECE,Male,81.21,82.96,9.25,0,Yes,66,100,3,"SQL, Python, Cloud Computing",Placed,Wipro,5.29,2026
+STU310,Mechanical,Male,65.15,68.51,7.41,0,Yes,49,79,4,"Cloud Computing, Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU311,ISE,Male,84.84,85.63,7.42,0,Yes,49,53,2,"Java, C++",Placed,Accenture,3.04,2026
+STU312,ISE,Male,94.66,83.24,8.64,0,Yes,53,64,3,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU313,ISE,Female,72.49,86.27,5.8,3,No,58,74,2,"Data Analytics, SQL, Python",Placed,IBM,7.93,2026
+STU314,CSE,Female,72.57,69.59,5.9,1,Yes,60,52,0,"Java, Web Development",Not Placed,Not Applicable,,2026
+STU315,CSE,Female,85.56,83.23,7.08,0,Yes,68,81,5,SQL,Placed,IBM,3.7,2026
+STU316,CSE,Female,85.16,90.99,7.8,0,Yes,75,70,5,SQL,Not Placed,Not Applicable,,2026
+STU317,ECE,Male,83.78,87.03,8.64,0,No,38,69,0,"Web Development, Python, Cloud Computing",Placed,IBM,5.58,2026
+STU318,EEE,Female,75.16,89.83,6.77,0,No,88,76,1,"SQL, Python, Cloud Computing",Not Placed,Not Applicable,,2026
+STU319,ISE,Male,72.69,64.36,7.62,0,No,57,73,4,"SQL, Web Development",Placed,Accenture,5.57,2026
+STU320,CSE,Female,69.69,71.94,6.78,0,Yes,85,58,3,"C++, Cloud Computing",Placed,Infosys,5.6,2026
+STU321,ISE,Male,91.1,77.54,6.75,0,Yes,81,73,0,"SQL, Web Development",Placed,Unplaced,5.39,2026
+STU322,ECE,Female,85.25,82.56,8.09,0,No,66,89,1,"Web Development, Cloud Computing",Not Placed,Not Applicable,,2026
+STU323,EEE,Female,69.79,64.58,6.51,0,No,77,67,1,"SQL, Cloud Computing",Placed,Infosys,5.47,2026
+STU324,Mechanical,Male,83.45,99.0,7.38,0,Yes,69,68,0,"Python, Data Analytics",Not Placed,Not Applicable,,2026
+STU325,CSE,Male,76.9,78.23,7.46,0,Yes,73,62,4,"Python, SQL",Placed,TCS,6.31,2026
+STU326,CSE,Male,81.11,82.45,8.46,0,Yes,70,75,3,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU327,CSE,Male,80.58,78.4,8.82,2,No,28,63,0,"C++, Cloud Computing, Python",Not Placed,Not Applicable,,2026
+STU328,ECE,Male,91.24,79.8,6.58,0,No,79,99,5,"Java, Python, Cloud Computing",Placed,Accenture,5.44,2026
+STU329,Mechanical,Male,85.93,77.8,7.96,1,Yes,95,65,0,"Cloud Computing, Web Development, Python",Not Placed,Not Applicable,,2026
+STU330,ISE,Male,87.03,73.57,7.95,0,Yes,84,82,3,"Java, Python",Placed,IBM,3.73,2026
+STU331,EEE,Female,81.21,90.1,7.1,0,No,83,60,1,"SQL, Data Analytics, Java",Placed,Accenture,5.15,2026
+STU332,ISE,Male,84.75,78.54,10.0,0,No,89,46,2,"Data Analytics, C++",Not Placed,Not Applicable,,2026
+STU333,ISE,Female,95.09,83.76,6.56,0,Yes,73,87,4,Data Analytics,Placed,Infosys,2.61,2026
+STU334,CSE,Male,79.97,83.04,6.26,0,Yes,75,83,5,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU335,CSE,Female,72.36,74.89,7.81,0,No,56,85,4,"SQL, Data Analytics, Python",Placed,Infosys,5.76,2026
+STU336,Civil,Male,75.45,99.0,8.4,0,Yes,52,86,3,"Java, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU337,EEE,Male,64.1,85.41,9.52,0,Yes,68,81,1,"Cloud Computing, Web Development",Placed,IBM,6.76,2026
+STU338,CSE,Male,82.46,93.8,8.61,1,No,62,91,4,"Python, SQL, Web Development",Placed,Unplaced,6.12,2026
+STU339,EEE,Male,75.98,89.05,8.56,2,Yes,89,85,4,Java,Placed,Infosys,5.38,2026
+STU340,Mechanical,Male,74.36,69.51,6.65,1,No,71,76,0,"Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU341,ISE,Female,65.47,72.09,8.38,0,No,90,65,5,"C++, Data Analytics, Cloud Computing",Placed,Accenture,4.41,2026
+STU342,ISE,Female,74.81,83.43,8.56,0,Yes,51,75,2,"Java, C++, Data Analytics",Placed,Infosys,4.93,2026
+STU343,ISE,Female,59.15,87.98,6.94,0,No,57,61,2,Data Analytics,Not Placed,Not Applicable,,2026
+STU344,ECE,Female,74.21,92.81,7.47,0,No,58,91,2,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU345,ECE,Male,82.09,80.0,7.66,0,Yes,32,74,5,"Java, Cloud Computing",Not Placed,Not Applicable,,2026
+STU346,ISE,Female,81.53,86.13,6.86,0,Yes,57,71,0,"C++, Java",Placed,Wipro,6.3,2026
+STU347,Civil,Female,87.12,62.29,9.24,0,No,83,77,2,C++,Placed,Infosys,5.85,2026
+STU348,Civil,Male,92.1,79.19,6.92,0,Yes,54,40,0,"C++, Cloud Computing",Not Placed,Not Applicable,,2026
+STU349,CSE,Male,68.82,69.73,6.65,0,Yes,61,95,0,"Cloud Computing, Java",Placed,Wipro,2.0,2026
+STU350,ISE,Male,86.03,78.21,7.26,0,Yes,59,55,5,Web Development,Not Placed,Not Applicable,,2026
+STU351,CSE,Male,80.81,75.28,6.08,1,Yes,75,61,4,Data Analytics,Not Placed,Not Applicable,,2026
+STU352,Mechanical,Male,67.34,95.97,7.58,0,Yes,54,54,0,"SQL, Web Development, Python",Not Placed,Not Applicable,,2026
+STU353,ISE,Male,77.81,73.14,8.95,0,Yes,60,73,5,"Python, Cloud Computing, Web Development",Placed,Wipro,4.55,2026
+STU354,EEE,Male,93.12,83.11,7.77,1,No,79,51,1,"C++, Data Analytics, Java",Not Placed,Not Applicable,,2026
+STU355,CSE,Male,68.55,79.47,5.74,0,No,70,94,3,"Python, Cloud Computing, Java",Not Placed,Not Applicable,,2026
+STU356,CSE,Male,62.58,79.63,6.38,0,Yes,74,70,1,"SQL, Web Development",Not Placed,Not Applicable,,2026
+STU357,EEE,Male,85.66,85.9,9.87,0,Yes,59,72,4,"C++, Cloud Computing",Placed,IBM,7.57,2026
+STU358,CSE,Male,81.89,76.85,9.83,1,Yes,56,93,5,"C++, Python",Not Placed,Not Applicable,,2026
+STU359,Mechanical,Male,88.82,83.89,7.62,0,No,71,70,5,Cloud Computing,Not Placed,Not Applicable,,2026
+STU360,ISE,Female,79.12,97.6,6.5,0,Yes,72,52,2,"SQL, C++, Data Analytics",Placed,IBM,6.2,2026
+STU361,ISE,Male,75.69,96.02,8.15,0,Yes,77,66,0,"Python, C++",Placed,IBM,6.75,2026
+STU362,Civil,Male,80.56,77.11,5.66,0,No,52,74,1,SQL,Not Placed,Not Applicable,,2026
+STU363,CSE,Female,79.87,81.89,6.7,0,No,72,93,3,Python,Placed,Infosys,3.29,2026
+STU364,CSE,Male,88.22,90.58,7.67,0,No,76,70,5,"Python, C++, SQL",Not Placed,Not Applicable,,2026
+STU365,ISE,Male,75.9,73.12,7.76,0,Yes,73,76,3,"Cloud Computing, Web Development",Not Placed,Not Applicable,,2026
+STU366,CSE,Male,75.39,83.18,7.17,0,Yes,21,72,0,"Python, Web Development, Cloud Computing",Placed,Wipro,7.34,2026
+STU367,Civil,Male,69.9,83.11,7.84,1,No,54,38,2,"Cloud Computing, C++, Data Analytics",Not Placed,Not Applicable,,2026
+STU368,CSE,Male,79.34,84.68,7.91,0,Yes,61,81,4,C++,Placed,Accenture,6.35,2026
+STU369,ECE,Female,84.97,91.81,9.29,0,Yes,67,77,5,C++,Placed,Unplaced,7.78,2026
+STU370,CSE,Male,78.11,80.98,9.39,0,Yes,59,91,3,Cloud Computing,Not Placed,Not Applicable,,2026
+STU371,EEE,Male,72.05,79.58,7.47,0,Yes,73,62,3,Java,Placed,Infosys,2.37,2026
+STU372,Mechanical,Male,71.4,83.13,6.2,0,No,60,62,0,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU373,ECE,Male,74.48,79.41,6.63,0,No,53,82,3,"Web Development, Python",Placed,IBM,3.33,2026
+STU374,ISE,Female,76.41,70.55,5.78,0,No,57,100,5,"Java, C++, SQL",Not Placed,Not Applicable,,2026
+STU375,EEE,Male,81.08,75.54,7.96,0,Yes,87,74,1,Cloud Computing,Placed,TCS,7.65,2026
+STU376,EEE,Male,76.41,73.51,6.69,1,No,65,62,2,"SQL, Cloud Computing",Not Placed,Not Applicable,,2026
+STU377,EEE,Male,85.25,87.16,7.31,0,Yes,79,63,3,"C++, Web Development",Not Placed,Not Applicable,,2026
+STU378,EEE,Male,78.86,71.93,7.95,1,No,84,58,2,Web Development,Not Placed,Not Applicable,,2026
+STU379,CSE,Male,84.59,81.55,4.65,0,No,62,73,4,"Java, Cloud Computing, SQL",Placed,Infosys,3.51,2026
+STU380,EEE,Male,99.0,57.59,7.01,0,Yes,81,80,4,"C++, Python",Placed,Wipro,4.69,2026
+STU381,CSE,Male,88.78,67.7,6.35,0,Yes,71,76,4,"Java, C++",Not Placed,Not Applicable,,2026
+STU382,ECE,Female,73.12,74.54,7.58,0,Yes,92,85,3,"SQL, Web Development",Not Placed,Not Applicable,,2026
+STU383,ISE,Female,83.8,53.5,7.06,0,Yes,78,58,4,Java,Placed,Capgemini,4.3,2026
+STU384,ECE,Male,74.35,83.13,7.47,0,Yes,68,95,1,"Java, Data Analytics, SQL",Placed,Accenture,6.72,2026
+STU385,CSE,Female,89.62,75.53,6.97,0,Yes,76,69,4,"Java, SQL",Placed,IBM,3.88,2026
+STU386,CSE,Female,81.41,80.67,7.01,0,No,70,39,5,"C++, Cloud Computing, Web Development",Placed,Tech Mahindra,3.8,2026
+STU387,Civil,Male,88.82,73.5,6.95,0,No,39,52,3,"Java, Cloud Computing",Placed,Unplaced,3.68,2026
+STU388,CSE,Female,72.84,92.0,7.8,0,Yes,44,55,2,Python,Placed,Wipro,6.11,2026
+STU389,ECE,Male,79.11,77.99,9.44,0,Yes,86,50,3,"Cloud Computing, Java, Web Development",Placed,IBM,6.9,2026
+STU390,CSE,Female,74.17,80.87,6.5,1,Yes,69,54,1,"Web Development, SQL, Data Analytics",Placed,TCS,5.98,2026
+STU391,CSE,Male,72.11,74.59,7.67,0,Yes,74,65,3,"Data Analytics, C++, Web Development",Placed,Capgemini,2.9,2026
+STU392,EEE,Male,74.5,71.45,7.31,0,No,72,64,2,"C++, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU393,CSE,Male,89.07,70.38,6.89,0,No,75,74,1,"Cloud Computing, Java",Placed,Unplaced,4.67,2026
+STU394,EEE,Female,78.96,88.28,7.59,0,No,84,85,1,"C++, Python, Cloud Computing",Placed,Accenture,7.66,2026
+STU395,Mechanical,Male,78.53,73.32,7.66,0,Yes,53,74,5,C++,Not Placed,Not Applicable,,2026
+STU396,ECE,Female,99.0,93.85,7.75,0,Yes,84,59,5,"C++, Cloud Computing",Placed,TCS,5.26,2026
+STU397,CSE,Male,73.86,73.37,8.03,0,No,58,71,4,"Web Development, SQL, Cloud Computing",Placed,Infosys,3.14,2026
+STU398,CSE,Male,57.35,75.54,6.78,0,No,84,60,4,Web Development,Not Placed,Not Applicable,,2026
+STU399,Mechanical,Female,69.05,84.19,7.79,0,No,80,49,4,"Data Analytics, Python, Java",Not Placed,Not Applicable,,2026
+STU400,EEE,Male,89.03,80.5,6.51,0,Yes,57,75,3,Web Development,Placed,Accenture,5.22,2026
+STU401,Civil,Female,89.03,67.29,5.99,1,Yes,73,64,1,"Java, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU402,CSE,Male,78.39,69.57,6.97,0,No,65,80,5,Python,Placed,IBM,6.66,2026
+STU403,ISE,Female,91.13,65.29,8.11,0,No,51,70,5,"Web Development, C++",Placed,IBM,7.36,2026
+STU404,ISE,Male,72.56,79.97,8.42,0,Yes,84,60,1,"Python, Cloud Computing",Placed,Accenture,5.55,2026
+STU405,ISE,Male,72.56,88.02,6.42,0,Yes,73,42,4,"Java, Web Development",Not Placed,Not Applicable,,2026
+STU406,Mechanical,Female,99.0,77.23,8.64,0,Yes,69,81,5,SQL,Placed,Accenture,5.69,2026
+STU407,ISE,Female,93.74,70.24,6.67,0,No,72,76,5,"Java, SQL",Placed,Wipro,6.27,2026
+STU408,ISE,Female,73.48,69.78,6.52,0,Yes,65,70,2,Python,Not Placed,Not Applicable,,2026
+STU409,Civil,Female,87.48,78.12,7.17,0,Yes,92,77,3,"Java, Python",Placed,Wipro,5.13,2026
+STU410,CSE,Male,81.25,74.9,8.88,1,Yes,71,71,3,Data Analytics,Not Placed,Not Applicable,,2026
+STU411,Mechanical,Male,77.14,76.77,7.81,0,No,75,67,3,"Data Analytics, Java, Python",Not Placed,Not Applicable,,2026
+STU412,Civil,Female,75.15,80.02,6.1,1,Yes,68,87,2,"C++, Java, Web Development",Not Placed,Not Applicable,,2026
+STU413,CSE,Male,81.52,65.2,9.02,1,Yes,57,45,5,"Java, Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU414,EEE,Male,73.39,99.0,7.21,0,Yes,41,61,3,"Java, SQL",Not Placed,Not Applicable,,2026
+STU415,Civil,Male,72.3,82.29,8.02,0,Yes,69,56,1,SQL,Placed,Infosys,6.11,2026
+STU416,CSE,Male,90.43,80.71,6.23,0,Yes,71,63,1,"C++, Java, SQL",Not Placed,Not Applicable,,2026
+STU417,CSE,Male,78.45,66.64,7.78,0,No,61,76,5,"Web Development, Python",Not Placed,Not Applicable,,2026
+STU418,CSE,Male,90.33,60.23,8.75,0,Yes,73,70,3,"C++, Web Development",Not Placed,Not Applicable,,2026
+STU419,ECE,Male,77.13,99.0,6.77,0,Yes,73,60,2,"Java, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU420,CSE,Male,83.26,99.0,8.45,0,No,66,88,0,Web Development,Placed,Tech Mahindra,3.57,2026
+STU421,EEE,Male,68.61,82.39,7.92,0,Yes,75,57,1,"SQL, Data Analytics",Placed,Infosys,4.08,2026
+STU422,CSE,Female,91.98,73.81,7.99,0,Yes,69,63,0,"SQL, Data Analytics",Placed,Wipro,3.75,2026
+STU423,Mechanical,Male,85.41,70.55,6.63,0,Yes,75,58,1,"Cloud Computing, Python",Placed,Unplaced,3.52,2026
+STU424,ISE,Female,87.58,83.97,6.63,1,No,85,89,0,"Cloud Computing, Web Development",Not Placed,Not Applicable,,2026
+STU425,ISE,Female,73.16,69.66,7.89,0,Yes,84,79,0,"Data Analytics, C++, Java",Placed,Tech Mahindra,4.22,2026
+STU426,CSE,Female,96.65,99.0,6.59,2,Yes,73,75,0,"Python, Java",Not Placed,Not Applicable,,2026
+STU427,ISE,Female,90.03,83.15,8.53,1,Yes,69,43,0,"Web Development, C++",Not Placed,Not Applicable,,2026
+STU428,ISE,Male,81.73,74.35,7.7,0,No,65,69,4,"Cloud Computing, SQL",Not Placed,Not Applicable,,2026
+STU429,Civil,Male,77.49,81.38,9.32,0,No,97,62,5,"SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU430,CSE,Female,81.41,73.76,7.48,0,No,63,66,0,"Web Development, C++, Python",Not Placed,Not Applicable,,2026
+STU431,CSE,Male,92.31,67.48,7.14,0,Yes,92,51,1,Java,Placed,Accenture,5.29,2026
+STU432,Civil,Male,85.94,91.76,5.64,1,Yes,78,52,2,"Cloud Computing, SQL, Java",Placed,Wipro,2.56,2026
+STU433,ECE,Female,93.58,74.65,8.33,2,No,77,82,3,"Data Analytics, Python, Java",Placed,TCS,5.34,2026
+STU434,CSE,Male,76.36,73.15,7.5,2,Yes,45,74,5,"C++, Web Development, Java",Placed,TCS,4.91,2026
+STU435,ISE,Male,81.95,66.7,8.13,0,No,57,49,0,"Web Development, C++, SQL",Placed,Unplaced,7.95,2026
+STU436,Civil,Male,75.47,85.7,5.54,0,Yes,81,77,3,Cloud Computing,Not Placed,Not Applicable,,2026
+STU437,Civil,Male,86.38,88.07,8.88,0,Yes,63,63,3,"C++, SQL",Not Placed,Not Applicable,,2026
+STU438,CSE,Female,87.72,88.87,6.41,0,No,68,88,0,"Python, Data Analytics",Placed,Capgemini,3.06,2026
+STU439,CSE,Male,60.81,77.93,6.86,0,No,58,77,3,SQL,Placed,Unplaced,2.0,2026
+STU440,ISE,Female,75.32,80.74,6.45,0,Yes,70,75,3,"Python, Java, SQL",Not Placed,Not Applicable,,2026
+STU441,ISE,Female,78.33,75.97,7.47,0,No,53,78,5,Web Development,Not Placed,Not Applicable,,2026
+STU442,ISE,Male,69.31,84.55,7.62,0,Yes,57,77,5,Web Development,Not Placed,Not Applicable,,2026
+STU443,Mechanical,Male,73.95,57.9,7.96,0,Yes,73,77,5,"Data Analytics, Java",Not Placed,Not Applicable,,2026
+STU444,CSE,Female,85.04,69.95,8.12,0,Yes,58,67,0,"C++, Python, Java",Not Placed,Not Applicable,,2026
+STU445,EEE,Male,85.71,99.0,7.85,1,Yes,75,87,5,Cloud Computing,Not Placed,Not Applicable,,2026
+STU446,CSE,Male,78.91,64.36,8.02,0,No,74,63,5,"SQL, Python, C++",Not Placed,Not Applicable,,2026
+STU447,ISE,Male,77.03,81.58,6.84,0,No,53,70,4,"SQL, Data Analytics",Placed,Unplaced,5.21,2026
+STU448,Mechanical,Female,84.6,76.67,9.09,0,No,73,68,4,Data Analytics,Not Placed,Not Applicable,,2026
+STU449,EEE,Female,86.23,89.21,6.71,2,No,79,64,5,"Cloud Computing, Data Analytics, Java",Placed,Wipro,4.95,2026
+STU450,ECE,Male,66.82,75.15,8.63,1,No,82,46,4,"Data Analytics, SQL",Placed,Capgemini,2.0,2026
+STU451,Mechanical,Female,60.85,84.46,8.55,0,No,61,45,5,"Python, SQL, Cloud Computing",Not Placed,Not Applicable,,2026
+STU452,Mechanical,Male,67.66,80.44,7.79,1,Yes,77,62,1,"Java, Python",Not Placed,Not Applicable,,2026
+STU453,ECE,Male,85.41,82.44,7.14,0,No,66,74,3,"C++, SQL",Not Placed,Not Applicable,,2026
+STU454,Mechanical,Female,82.25,76.96,7.07,0,No,73,73,0,SQL,Placed,Wipro,4.26,2026
+STU455,EEE,Female,73.06,62.66,8.93,0,Yes,54,93,2,"Data Analytics, C++",Placed,IBM,8.97,2026
+STU456,ECE,Male,76.49,61.53,7.12,0,Yes,68,57,3,"Java, Web Development",Placed,Infosys,3.66,2026
+STU457,ISE,Male,53.81,83.83,9.97,1,Yes,67,63,3,"Cloud Computing, Web Development, C++",Placed,Capgemini,10.91,2026
+STU458,ISE,Female,66.61,74.57,8.55,1,No,68,87,3,"Cloud Computing, C++",Placed,Accenture,6.49,2026
+STU459,CSE,Female,92.21,87.66,8.53,0,Yes,75,81,4,"SQL, Cloud Computing, Java",Placed,Wipro,5.98,2026
+STU460,ISE,Female,74.15,82.39,6.55,0,No,20,100,5,"Cloud Computing, C++",Not Placed,Not Applicable,,2026
+STU461,ISE,Male,77.62,96.52,7.3,0,No,76,69,0,"Web Development, Python, C++",Placed,IBM,6.9,2026
+STU462,Mechanical,Female,79.5,64.63,6.22,0,Yes,94,76,1,"SQL, Java",Not Placed,Not Applicable,,2026
+STU463,Mechanical,Male,78.02,91.25,6.41,0,Yes,64,72,0,C++,Not Placed,Not Applicable,,2026
+STU464,Mechanical,Female,88.31,91.18,7.09,1,Yes,65,62,3,"SQL, Cloud Computing, Data Analytics",Placed,Wipro,6.0,2026
+STU465,ISE,Male,79.58,84.38,7.74,0,Yes,70,67,2,"SQL, Python, Cloud Computing",Placed,Infosys,4.32,2026
+STU466,ECE,Male,83.88,82.02,6.59,0,No,81,59,4,"SQL, Data Analytics, Java",Not Placed,Not Applicable,,2026
+STU467,ECE,Male,94.95,87.33,8.36,0,Yes,67,83,5,"Python, C++",Not Placed,Not Applicable,,2026
+STU468,Civil,Male,89.02,79.79,8.54,1,No,86,56,0,Web Development,Placed,Capgemini,4.58,2026
+STU469,ECE,Male,93.92,84.61,9.42,1,No,70,70,3,"Data Analytics, Python",Placed,Accenture,7.81,2026
+STU470,Civil,Male,92.19,76.38,7.35,1,No,91,74,4,C++,Placed,Unplaced,6.2,2026
+STU471,CSE,Female,79.74,91.87,7.43,1,Yes,93,75,0,"Data Analytics, SQL",Not Placed,Not Applicable,,2026
+STU472,Civil,Male,80.54,81.35,9.12,0,Yes,55,79,3,Data Analytics,Placed,Wipro,6.62,2026
+STU473,ISE,Female,86.75,83.14,7.46,0,Yes,63,66,4,Cloud Computing,Placed,Tech Mahindra,3.12,2026
+STU474,CSE,Male,90.06,85.91,7.57,0,No,64,69,0,"Cloud Computing, SQL",Not Placed,Not Applicable,,2026
+STU475,ISE,Female,87.5,61.6,5.92,1,Yes,86,46,0,Data Analytics,Placed,Infosys,9.13,2026
+STU476,ECE,Female,88.26,61.92,7.83,0,Yes,54,80,3,"Java, Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU477,ISE,Male,99.0,92.21,6.6,0,Yes,90,75,0,"Web Development, Data Analytics, SQL",Placed,Tech Mahindra,4.03,2026
+STU478,CSE,Female,69.38,72.5,8.9,0,Yes,78,37,4,SQL,Not Placed,Not Applicable,,2026
+STU479,EEE,Female,77.54,58.76,8.32,0,Yes,53,50,1,"Python, Cloud Computing, Web Development",Not Placed,Not Applicable,,2026
+STU480,ECE,Female,89.78,86.07,4.5,1,No,46,67,4,"Python, SQL, Java",Placed,Wipro,2.37,2026
+STU481,EEE,Female,91.23,64.89,8.46,1,No,42,68,0,"C++, SQL, Data Analytics",Not Placed,Not Applicable,,2026
+STU482,CSE,Female,62.18,83.47,9.02,0,Yes,63,61,2,"Data Analytics, Web Development, C++",Not Placed,Not Applicable,,2026
+STU483,CSE,Male,69.9,66.55,8.18,0,Yes,59,80,0,"SQL, Data Analytics",Placed,TCS,8.32,2026
+STU484,ECE,Female,87.59,86.45,6.86,0,Yes,84,63,2,Data Analytics,Placed,Accenture,4.87,2026
+STU485,ECE,Male,96.79,83.54,8.04,0,Yes,53,55,5,Java,Placed,Capgemini,5.39,2026
+STU486,ISE,Male,73.95,99.0,5.95,1,Yes,73,55,2,"Python, SQL",Not Placed,Not Applicable,,2026
+STU487,ECE,Female,75.83,82.19,6.11,0,No,74,83,5,Cloud Computing,Not Placed,Not Applicable,,2026
+STU488,ECE,Female,79.08,72.91,6.84,0,No,70,66,2,"Data Analytics, Python, C++",Not Placed,Not Applicable,,2026
+STU489,ISE,Male,75.69,84.39,8.85,0,No,60,64,0,"SQL, Java, Python",Placed,Infosys,3.45,2026
+STU490,ISE,Female,86.42,92.86,7.19,0,Yes,81,50,1,"C++, Web Development",Placed,Unplaced,4.68,2026
+STU491,EEE,Male,85.2,99.0,7.36,1,No,60,61,5,"Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU492,ECE,Male,74.79,68.2,7.2,1,Yes,43,65,0,Data Analytics,Not Placed,Not Applicable,,2026
+STU493,ISE,Female,82.65,75.23,9.01,0,No,27,69,4,"Web Development, Python, Java",Placed,Tech Mahindra,8.27,2026
+STU494,CSE,Male,75.09,80.34,4.79,0,Yes,80,44,2,Web Development,Not Placed,Not Applicable,,2026
+STU495,Civil,Male,82.59,97.14,7.17,0,No,48,67,3,"Python, SQL, Web Development",Not Placed,Not Applicable,,2026
+STU496,CSE,Female,75.26,81.37,8.89,0,No,65,69,5,"Cloud Computing, Web Development, SQL",Not Placed,Not Applicable,,2026
+STU497,EEE,Female,80.9,73.74,8.61,0,Yes,79,66,4,"Java, Cloud Computing, Data Analytics",Not Placed,Not Applicable,,2026
+STU498,ECE,Male,82.18,87.59,7.42,0,Yes,81,61,2,C++,Placed,IBM,4.84,2026
+STU499,ECE,Female,79.86,78.29,6.08,1,Yes,85,69,4,C++,Placed,Infosys,6.27,2026
+STU500,ISE,Male,77.54,98.14,7.64,0,Yes,83,62,5,Python,Placed,Accenture,5.11,2026
